@@ -1,0 +1,32 @@
+  1-   Git est un système de contrôle de version distribué qui permet de partager des fichiers
+, de suivre les historiques complet des fichiers,
+travailler sur plusieurs fonctionnalités en parallèle.
+
+  2- Sur git intervient une notion importante qui est celle de dépot.
+Un dépot est un dossier contenant votre projet et tout l'historique de ses modifications. 
+Il exixte deux types de dépots a savoir: 
+   - Le dépot local qui est réalisé sur la machine.
+   - Le depot distant qui est réalisé sur Github.
+  3- On distingue 3 zones sur Git a savoir :
+   - Le working directory qui représente nos dossiers actuels
+   - Le staging area qui représente les fichiers en préparation pour le commit
+   - Le repository qui représente l'historique d'enregistrement des commits
+  
+  4- nous avons également vu quelques commandes Guit comme:
+   - git init qui permet d'initier le dépot
+   - git status qui permet de vérifier l'état du dépot
+   - git add .  qui permmet d'ajouter tous les fichiers modifiés
+   - git commit -m qui permet d'ajouter une description concernant les modifications
+   - git log  pour voir l'historique des commits
+   - git log --oneline pour afficher l'historique en une ligne
+   - git diff pour voir les modifs non stagées
+   - git diff --staged pour voir les modifs stagées
+ 
+ 5- uen branche permet de dupliquer identiquement le projet
+   quelques commandes pour créer et gérer les branches:
+    - git branch pour lister toutes les branches
+    -  git branch "nom de la branche" pour gréer une branche
+    -  git checkout "nom de la branche" pour changer de branche
+    - git checkout -b "nom de la branche" pour créer et basculer vers une branche en une seule commande
+    - git merge pour fusionner une branche
+    - git branch -d pour supprimer une branche
